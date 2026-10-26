@@ -1,0 +1,25 @@
+{"question": "How many days of paid annual leave do full-time employees get?", "doc": "handbook.md", "must_contain": "27 days"}
+{"question": "How long is parental leave?", "doc": "handbook.md", "must_contain": "20 weeks"}
+{"question": "I'm having a baby, how much time off do I get?", "doc": "handbook.md", "must_contain": "20 weeks"}
+{"question": "Can I carry unused vacation into next year?", "doc": "handbook.md", "must_contain": "carried over"}
+{"question": "What is the home office stipend?", "doc": "handbook.md", "must_contain": "750 euros"}
+{"question": "How long can I work from abroad?", "doc": "handbook.md", "must_contain": "90 days"}
+{"question": "Do I need a doctor's note when I'm ill?", "doc": "handbook.md", "must_contain": "doctor"}
+{"question": "How much can I spend on courses and conferences each year?", "doc": "handbook.md", "must_contain": "1,200 euros"}
+{"question": "What should I do if my laptop gets stolen?", "doc": "handbook.md", "must_contain": "wiped remotely"}
+{"question": "What are core hours?", "doc": "handbook.md", "must_contain": "11:00 to 15:00"}
+{"question": "How many approvals does a change to authentication need?", "doc": "engineering.md", "must_contain": "two approvals"}
+{"question": "Can we ship to production on a Friday afternoon?", "doc": "engineering.md", "must_contain": "Fridays"}
+{"question": "How long is a release held in the canary region?", "doc": "engineering.md", "must_contain": "30 minutes"}
+{"question": "How much are engineers paid for being on call?", "doc": "engineering.md", "must_contain": "300 euros"}
+{"question": "What counts as a SEV1 incident?", "doc": "engineering.md", "must_contain": "SEV1"}
+{"question": "Which database stores the sensor readings?", "doc": "engineering.md", "must_contain": "TimescaleDB"}
+{"question": "When are postmortems published?", "doc": "engineering.md", "must_contain": "postmortem"}
+{"question": "How much does the cheapest plan cost?", "doc": "tidepool-faq.md", "must_contain": "49 euros"}
+{"question": "Is there a discount for universities and research labs?", "doc": "tidepool-faq.md", "must_contain": "40 percent"}
+{"question": "How often do sensors send data?", "doc": "tidepool-faq.md", "must_contain": "60 seconds"}
+{"question": "What happens when a buoy stops reporting?", "doc": "tidepool-faq.md", "must_contain": "silent"}
+{"question": "Can I download my data as a spreadsheet?", "doc": "tidepool-faq.md", "must_contain": "CSV"}
+{"question": "What is the API rate limit?", "doc": "tidepool-faq.md", "must_contain": "600 per minute"}
+{"question": "Where is customer data hosted?", "doc": "tidepool-faq.md", "must_contain": "EU data centres"}
+{"question": "How quickly does support reply for the biggest plan?", "doc": "tidepool-faq.md", "must_contain": "four hours"}
